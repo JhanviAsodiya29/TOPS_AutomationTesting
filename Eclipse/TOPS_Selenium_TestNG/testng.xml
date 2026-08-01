@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="15th_April_Batch">
+  <test thread-count="5" name="15th_April_Batch_Test">
+  
+    <classes>
+    	<parameter name="browser" value="chrome">
+    	<parameter name="username" value="9586717560">
+    	<parameter name="pass" value="9586717560">
+    
+    	<!-- <class name="com.example.Day28_TestExample1"/> 
+      		 <class name="com.example.Day28_Test_Login_CareerCenter"> 
+      		 <class name = "Day29_Login_CareerCenterWithDataProvider.java">
+      		 <class name="com.example.Day28_TestClass1">
+      		 <class name="com.example.Day29_TestwithXMLParam">-->
+      		 <class name = "Day31_CareerCenterLogin.java"></class>
+      		
+    	</parameter>
+    	</parameter>
+    	</parameter>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
