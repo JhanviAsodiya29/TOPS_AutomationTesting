@@ -24,3 +24,6 @@ release.properties
 # OS files
 .DS_Store
 Thumbs.db
+
+# Antigravity / VS Code
+.vscode/
