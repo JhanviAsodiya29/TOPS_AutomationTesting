@@ -1,0 +1,17 @@
+Selenium WebDriver Assessment:
+
+Section A: Conceptual Questions
+1. You are automating a login feature using Java and Selenium. Explain why Java is suitable for building reusable automation logic.
+- Java allows us to create reusable methods and classes, so automation code can be reused across multiple test cases.
+
+2. During automation execution, login validation fails intermittently. Explain how control statements can be used to handle different outcomes.
+- Control statements help the script make decisions based on different conditions, such as successful or failed login.
+
+3. Error messages on the login page change dynamically. Explain how string handling helps validate correct messages.
+- String handling helps us compare and validate text displayed on a webpage. We can use methods like contains(), equals() to check whether the expected error message is displayed
+
+4. Explain how object-oriented concepts improve maintainability in automation frameworks.
+- OOPS makes the automation framework reusable, organized, and easy to maintain.
+
+5. An automation script fails due to invalid input. Explain how exception handling helps prevent script termination
+- Exception handling allows us to handle unexpected errors without abruptly terminating the automation script.

@@ -1,0 +1,49 @@
+Section C – Mini Capstone Project
+
+1. Test Plan
+
+Project: Login Automation Testing
+
+Scope: Test application launch, valid login, invalid login, error handling, and logout.
+
+Tools: Java, Selenium, TestNG, Maven, Git, Jenkins
+
+Test Data: Valid and invalid username and password combinations stored using arrays.
+
+Risks: Application unavailable, invalid test data, browser issues, or login failure.
+
+Execution: Launch → Login → Validate → Handle Error → Logout → Generate Result.
+
+2. Requirements Traceability Matrix
+
+Requirement - Method / Scenario
+Application Launch - launchApplication()
+Valid Login - login()
+Invalid Login - login() + Exception Handling
+Multiple Users - 2D Array + Loop
+Logout - logout()
+
+3. End-to-End Test Scenario
+
+Test Case: Login End-to-End Test
+
+Steps:
+Launch application.
+Enter username and password.
+Click Login.
+Validate login.
+If login fails, handle the exception.
+Logout after successful login.
+Store Pass/Fail result in results.txt.
+
+Expected Result:
+User should be able to login successfully, invalid login should be handled without crashing, and the result should be recorded.
+
+4. Test Summary Report
+
+Total Tests: 3
+Passed: 2
+Failed: 1
+Exceptions Handled: 1
+
+Execution Status: Completed
